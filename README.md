@@ -5,4 +5,3 @@ Proof of the Halanay lemma cannot be released as required by the project's NDA, 
 
 Main Result: pinning-synchronization-with-etc-and-the-reduced-halanay-result.md. 
 Simulation: Python files. 
-Simulation development logs and brief result discussion: synchronization-simulation-with-python.md. 
